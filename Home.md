@@ -97,4 +97,4 @@ Managing user environment variables
 2. set |more (see all variables)
 3. set | grep HISTSIZE
 4. >echo $HISTSIZE> ~/valueofHISTSIZE.txt ,set> ~/valueofALLon01012019.txt, export HISTSIZE
- 
+5. exec env TMOUT=3600 bash
